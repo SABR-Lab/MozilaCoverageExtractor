@@ -1,0 +1,1 @@
+`python codecoverage.py ~/mozilla-central -o ./out`

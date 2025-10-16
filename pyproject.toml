@@ -1,0 +1,14 @@
+[project]
+name = "cov"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "firefox-code-coverage>=1.1.6",
+    "python-magic>=0.4.27",
+    "requests>=2.32.5",
+    "taskcluster>=91.0.0",
+    "tenacity>=9.1.2",
+    "zstandard>=0.25.0",
+]
